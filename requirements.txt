@@ -11,3 +11,4 @@ pypinyin
 gender-guesser
 pyloudnorm
 soundfile
+cn2an
